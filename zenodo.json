@@ -1,0 +1,24 @@
+{
+  "title": "Clasificación automática de trámites gubernamentales: exploración y comparativa TF-IDF vs. embeddings semánticos — caso RUTS Hidalgo",
+  "creators": [
+    {
+      "name": "Santos Martínez, Víctor Manuel",
+      "affiliation": "Universidad Politécnica Metropolitana de Hidalgo"
+    }
+  ],
+  "description": "Establece el primer diagnóstico cuantitativo del Registro Único de Trámites y Servicios (RUTS) del estado de Hidalgo y fija las métricas de línea base para la tarea de clasificación automática de trámites por categoría temática. Compara el desempeño de técnicas léxicas (TF-IDF) contra semánticas (Embeddings multilingües) en un corpus de ~2,211 trámites públicos.",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "RUTS",
+    "Hidalgo",
+    "NLP",
+    "Classification",
+    "TF-IDF",
+    "Embeddings",
+    "Government",
+    "Open Data"
+  ],
+  "publication_type": "software",
+  "upload_type": "software"
+}
